@@ -25,7 +25,7 @@ public class Animal{
 public record class GetAnimalsBySpecie(string specie) : IRequest<Animal>;
 
 [CallableHandler]
-public class GetAnimalBySpecieHandler : IRequestHandler<GetAnimalsBySpecie, Animal>{
+public partial class GetAnimalBySpecieHandler : IRequestHandler<GetAnimalsBySpecie, Animal>{
     public async Task<Animal> HandleAsync(GetAnimalsBySpecie request, CancellationToken){
         return await //... Whathever the logic is;
     }
